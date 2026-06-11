@@ -1,0 +1,22 @@
+# .pubignore replaces .gitignore for publishing, so build artifacts must be
+# listed here too.
+build/
+.dart_tool/
+pubspec.lock
+.idea/
+*.iml
+
+# Keep the published archive lean: the example's lib/ and pubspec are enough
+# for pub.dev; platform scaffolding and screenshot tooling stay on GitHub.
+screenshots/_frames/
+screenshots/shimmer.gif
+screenshots/banner.png
+screenshots/streak.png
+tool/
+example/android/
+example/ios/
+example/macos/
+example/web/
+example/test/
+example/analysis_options.yaml
+glossy_text.iml

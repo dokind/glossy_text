@@ -1,0 +1,33 @@
+name: glossy_text
+description: "Glossy candy-style text for Flutter: outlined, gradient-filled glyphs with highlight bands, color-derived presets, and an animated shimmer sweep."
+version: 0.1.0
+repository: https://github.com/dokind/glossy_text
+issue_tracker: https://github.com/dokind/glossy_text/issues
+
+topics:
+  - text
+  - typography
+  - gradient
+  - shimmer
+  - widgets
+
+screenshots:
+  - description: "Glossy candy text presets"
+    path: screenshots/presets.png
+  - description: "Effects derived from a single color with GlossyTextEffect.candy()"
+    path: screenshots/candy.png
+  - description: "Gold and silver presets on a dark background"
+    path: screenshots/dark.png
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
